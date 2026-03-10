@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Banker's Algorithm Simulator</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap"
+        rel="stylesheet"
+    />
+</head>
+<body>
+    <div class="container">
+        <header class="glass-card setup">
+            <h1>Banker's Algorithm Simulator</h1>
+            <div class="controls">
+                <label for="processCount">Processes</label>
+                <input type="number" id="processCount" min="1" max="10" value="3" />
+                <label for="resourceCount">Resources</label>
+                <input type="number" id="resourceCount" min="1" max="10" value="3" />
+                <button id="initBtn">Initialize State</button>
+                <button id="sampleBtn">Load Sample Data</button>
+            </div>
+        </header>
+
+        <main class="glass-card matrices">
+            <div class="matrix-group">
+                <h2>Allocation</h2>
+                <div id="allocationTableHolder"></div>
+            </div>
+            <div class="matrix-group">
+                <h2>Max</h2>
+                <div id="maxTableHolder"></div>
+            </div>
+            <div class="matrix-group">
+                <h2>Need</h2>
+                <div id="needTableHolder"></div>
+            </div>
+            <div class="matrix-group">
+                <h2>Available</h2>
+                <div id="availableTableHolder"></div>
+            </div>
+        </main>
+
+        <section class="glass-card actions">
+            <button id="runSafetyBtn">Run Safety Algorithm</button>
+            <div class="request-form">
+                <h3>Resource Request</h3>
+                <label for="targetProcess">Process</label>
+                <select id="targetProcess"></select>
+                <div id="requestInputs"></div>
+                <button id="requestBtn">Request</button>
+            </div>
+        </section>
+
+        <section class="glass-card log">
+            <h2>Execution Log</h2>
+            <pre id="logArea"></pre>
+        </section>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
